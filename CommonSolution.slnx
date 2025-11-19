@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CommonDataAccess/CommonDataAccess.csproj" />
+  <Project Path="Extentions/Extentions.csproj" Id="930efc46-860d-4534-8ad1-0b4eef65a49a" />
+</Solution>
